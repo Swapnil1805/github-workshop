@@ -1,0 +1,16 @@
+19 git status                                                                                                      
+  20 python testing.py                                                                                               
+  21 git add testing.py                                                                                              
+  22 git status                                                                                                      
+  23 git commit -m "added testing files"                                                                             
+  24 git status                                                                                                      
+  25 git config --global user.name "Swapnil1805"                                                                     
+  26 git config --global user.email "swapnilpatil9807@gmail.com"                                                     
+  27 git config --global user.name                                                                                   
+  28 git config --global user.email                                                                                  
+  29 git commit -m "added testing files"                                                                             
+  30 rm testing.py                                                                                                   
+  31 git status                                                                                                      
+  32 git resote testing.py                                                                                           
+  33 git restore testing.py                                                                                          
+  34 git status      

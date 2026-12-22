@@ -14,3 +14,4 @@
   32 git resote testing.py                                                                                           
   33 git restore testing.py                                                                                          
   34 git status      
+  git push origin master                                                   
